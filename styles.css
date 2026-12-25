@@ -3,3 +3,36 @@
 .hero-character{height:485px;min-width:0;overflow:visible}
 .hero-gif{display:block;width:100%;max-width:560px;max-height:485px;height:auto;object-fit:contain;border:0;border-radius:0;filter:drop-shadow(0 0 28px #087dff55) drop-shadow(0 18px 30px #0006)}
 @media(max-width:680px){.hero-character{height:auto;min-height:0;max-height:none;margin:10px auto 0}.hero-gif{width:min(100%,430px);max-height:360px;margin:auto}}
+
+
+/* Living winter-night atmosphere */
+.sky{background-size:180% 180%;animation:sky-drift 28s ease-in-out infinite alternate}
+@keyframes sky-drift{0%{background-position:0% 0%}100%{background-position:100% 70%}}
+.stars{animation:star-drift 70s linear infinite,star-twinkle 5s ease-in-out infinite alternate}
+@keyframes star-drift{to{background-position:0 180px,32px 220px,90px 197px}}
+@keyframes star-twinkle{0%{opacity:.28}100%{opacity:.68}}
+.snow-a{animation:snowfall 19s linear infinite,snow-glow 4s ease-in-out infinite alternate}
+.snow-b{animation:snowfall 31s linear infinite reverse,snow-glow 6s ease-in-out infinite alternate-reverse}
+@keyframes snow-glow{0%{opacity:.08}100%{opacity:.27}}
+.light-string:after{animation:bulb-twinkle 3.8s ease-in-out infinite alternate}
+@keyframes bulb-twinkle{0%{opacity:.72;filter:drop-shadow(0 0 4px #ffc65c)}50%{opacity:1;filter:drop-shadow(0 0 11px #fff0a0)}100%{opacity:.82;filter:drop-shadow(0 0 6px #ffc65c)}}
+.hero-gif{animation:hero-float 6s ease-in-out infinite;transform-origin:50% 55%}
+@keyframes hero-float{0%,100%{transform:translateY(0) rotate(-.35deg)}50%{transform:translateY(-11px) rotate(.35deg)}}
+.hero-content{animation:hero-enter 1s cubic-bezier(.2,.75,.2,1) both}
+@keyframes hero-enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.hero h1{background:linear-gradient(110deg,#fff 0%,#fff 38%,#bcefff 48%,#fff 58%,#fff 100%);background-size:220% 100%;background-clip:text;-webkit-background-clip:text;animation:title-sheen 9s ease-in-out infinite;color:transparent}
+.hero h1 .blue-word{-webkit-text-fill-color:#0b9bff}
+@keyframes title-sheen{0%,35%{background-position:100% 0}75%,100%{background-position:0 0}}
+.video-panel{isolation:isolate}
+.video-panel:before{animation:orbit 18s linear infinite}
+.video-panel:after{animation:orbit 24s linear infinite reverse}
+@keyframes orbit{to{transform:rotate(388deg)}}
+.play-button{animation:play-pulse 3s ease-in-out infinite}
+@keyframes play-pulse{0%,100%{box-shadow:0 0 0 12px #2ebdff1c,0 0 45px #0daaff77}50%{box-shadow:0 0 0 20px #2ebdff0c,0 0 65px #0daaffaa}}
+.community-card{position:relative;overflow:hidden}
+.community-card:after{content:"";position:absolute;top:-130%;left:-45%;width:35%;height:350%;transform:rotate(28deg);background:linear-gradient(90deg,transparent,#8ceaff18,transparent);transition:left .7s ease}
+.community-card:hover:after{left:125%}
+.about-orb{animation:orb-breathe 7s ease-in-out infinite}
+@keyframes orb-breathe{0%,100%{filter:brightness(1);transform:translateY(0)}50%{filter:brightness(1.12);transform:translateY(-7px)}}
+@media(max-width:680px){.hero-gif{animation:hero-float 6s ease-in-out infinite}.sky{height:900px}}
+@media(prefers-reduced-motion:reduce){.sky,.stars,.snow,.light-string:after,.hero-gif,.hero-content,.hero h1,.video-panel:before,.video-panel:after,.play-button,.about-orb{animation:none!important}}
