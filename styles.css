@@ -363,3 +363,17 @@ body.intro-playing>.site-header,body.intro-playing>main,body.intro-playing>.tick
   .cutscene-subscribe{left:50%;top:68%;transform:translateX(-50%)}
   .cutscene-gift{left:50%}
 }
+
+
+/* Stronger, heavier closing message in the launch intro. */
+.cutscene-caption{
+  font-weight:900;
+  letter-spacing:2.4px;
+  -webkit-text-stroke:.45px currentColor;
+  text-shadow:0 4px 20px #000,0 0 18px #20bfff88;
+}
+.cutscene-caption strong{
+  font-weight:900;
+  -webkit-text-stroke:.8px currentColor;
+  text-shadow:0 4px 24px #000,0 0 22px #20bfff99;
+}
