@@ -259,3 +259,22 @@ body.intro-playing>.site-header,body.intro-playing>main,body.intro-playing>.tick
 .launch-cutscene.is-leaving{opacity:0;visibility:hidden;transition:opacity .9s ease,visibility .9s}
 @media(max-width:680px){.cutscene-topline{top:4%;font-size:8px;letter-spacing:1.5px}.cutscene-title{top:11%;font-size:34px}.cutscene-character{width:105vw;height:54vh;top:47%}.cutscene-santa{top:31%;font-size:62px}.cutscene-gift{left:calc(50% + 65px);font-size:54px}.cutscene-subscribe{left:50%;top:68%;transform:translateX(-50%)}.cutscene-button{padding:14px 19px;font-size:13px}.cutscene-caption{bottom:13%;padding:0 12px;font-size:14px}.cutscene-caption strong{font-size:35px}.cutscene-skip{right:4%;bottom:4%;padding:9px 12px}}
 @media(prefers-reduced-motion:reduce){.cutscene-santa,.cutscene-gift,.cutscene-button,.cutscene-subscribe,.cutscene-caption,.cutscene-progress i{animation:none!important}.cutscene-caption{opacity:1}}
+
+
+/* Full illustrated Santa: hat, face, beard, coat, belt and boots. */
+.cutscene-santa{align-items:center;gap:8px;font-size:clamp(54px,7vw,82px)}
+.santa-figure{position:relative;flex:0 0 112px;width:112px;height:166px;filter:drop-shadow(0 10px 9px #0008);transform:rotate(-5deg)}
+.santa-face{position:absolute;z-index:3;left:34px;top:28px;width:48px;height:47px;border-radius:45%;background:linear-gradient(145deg,#ffe0bd,#d99569);border:3px solid #f4eee4}
+.santa-face:before,.santa-face:after{content:"";position:absolute;top:19px;width:5px;height:7px;border-radius:50%;background:#29202a}
+.santa-face:before{left:10px}.santa-face:after{right:10px}
+.santa-face b{position:absolute;left:19px;top:29px;width:9px;height:5px;border-bottom:2px solid #7b3030;border-radius:50%}
+.santa-hat{position:absolute;z-index:4;left:27px;top:3px;width:62px;height:39px;background:#d9233d;border-radius:55% 55% 8px 8px;transform:rotate(-13deg);border-bottom:8px solid #fff4e9}
+.santa-hat:after{content:"";position:absolute;right:-8px;top:-8px;width:17px;height:17px;border-radius:50%;background:#fff}
+.santa-beard{position:absolute;z-index:4;left:32px;top:61px;width:52px;height:43px;background:#fff8e9;clip-path:polygon(0 0,100% 0,87% 62%,50% 100%,13% 62%);filter:drop-shadow(0 3px 2px #0003)}
+.santa-body{position:absolute;z-index:2;left:16px;top:83px;width:82px;height:76px;border-radius:30px 30px 15px 15px;background:linear-gradient(120deg,#f33a4e,#a90e2c);border:4px solid #fff0e6}
+.santa-body:after{content:"";position:absolute;left:0;right:0;top:43px;height:9px;background:#242b3c;border-top:2px solid #f8d36e;border-bottom:2px solid #f8d36e}
+.santa-body b{position:absolute;left:34px;top:43px;width:13px;height:9px;border:3px solid #f8d36e;border-radius:2px;z-index:2}
+.santa-arm{position:absolute;z-index:1;right:0;top:91px;width:30px;height:65px;border-radius:18px;background:#d9233d;border:4px solid #fff0e6;transform:rotate(-28deg);transform-origin:top center}
+.santa-boots{position:absolute;z-index:3;left:20px;bottom:0;width:75px;height:18px;border-left:19px solid #292b39;border-right:19px solid #292b39;border-radius:0 0 12px 12px}
+.santa-sleigh{font-size:1.18em;filter:drop-shadow(0 8px 8px #0008);margin-left:-8px}
+@media(max-width:680px){.santa-figure{transform:scale(.72) rotate(-5deg);transform-origin:center right;margin-right:-24px}.santa-sleigh{font-size:1em}}
