@@ -40,3 +40,19 @@
 
 /* Keep the original character artwork; disable the misplaced replacement arm. */
 .hero-gif{display:none!important;animation:none!important}
+
+
+/* Subtle shoulder-led wave using the original sleeve artwork */
+.character-arm{
+  transform-origin:14% 12%;
+  animation:gioren-natural-wave 1.8s ease-in-out infinite;
+}
+@keyframes gioren-natural-wave{
+  0%,100%{transform:rotate(-9deg)}
+  30%{transform:rotate(-19deg)}
+  55%{transform:rotate(-5deg)}
+  80%{transform:rotate(-17deg)}
+}
+@media(prefers-reduced-motion:reduce){
+  .character-arm{animation:none!important;transform:rotate(-9deg)}
+}
