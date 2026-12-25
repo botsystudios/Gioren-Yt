@@ -134,3 +134,24 @@
     max-height:360px;
   }
 }
+
+
+
+/* Christmas subscribe moment — Santa delivers a gift, then Gioren takes the button away. */
+.holiday-stage{position:relative;isolation:isolate;overflow:hidden;min-height:485px}
+.holiday-stage .holiday-gioren{position:relative;z-index:1;animation:gioren-christmas-pull 14s ease-in-out infinite!important;will-change:transform}
+.holiday-santa{position:absolute;z-index:5;top:5%;left:-25%;font-size:clamp(54px,7vw,82px);filter:drop-shadow(0 8px 10px #0008);animation:santa-delivery 14s ease-in-out infinite;pointer-events:none}
+.holiday-gift{position:absolute;z-index:6;top:-18%;left:42%;font-size:clamp(38px,5vw,58px);filter:drop-shadow(0 8px 9px #0008);animation:gift-drop 14s cubic-bezier(.2,.75,.25,1) infinite;pointer-events:none}
+.holiday-subscribe{position:absolute;z-index:8;left:50%;bottom:12%;width:max-content;max-width:90%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:9px;animation:button-takeaway 14s ease-in-out infinite}
+.holiday-prompt{font:800 9px var(--body);letter-spacing:1.5px;color:#dffaff;text-shadow:0 2px 9px #00152e;text-align:center}
+.holiday-button{display:flex;align-items:center;gap:13px;padding:14px 20px;border-radius:7px;background:#ff163d;color:#fff;border:1px solid #ff7188;box-shadow:0 9px 28px #ff163d66,0 0 0 5px #ff163d20;font:900 12px var(--body);letter-spacing:1.3px;white-space:nowrap;transition:background .3s}
+.holiday-play{font-size:12px;background:#fff;color:#f20d37;border-radius:4px;padding:4px 6px}
+.holiday-button b{font-size:15px}
+.holiday-caption{position:absolute;z-index:7;bottom:3%;left:50%;transform:translateX(-50%);width:max-content;max-width:100%;font:800 9px var(--body);letter-spacing:1.2px;color:#bcefff;text-shadow:0 2px 8px #00152e;animation:caption-fade 14s ease-in-out infinite}
+@keyframes santa-delivery{0%,8%{transform:translate(-35px,-15px) rotate(-12deg);left:-28%;opacity:0}17%{opacity:1}28%{left:27%;transform:translate(0,0) rotate(8deg)}39%,100%{left:27%;opacity:0;transform:translate(15px,12px) rotate(18deg)}}
+@keyframes gift-drop{0%,22%{top:-18%;opacity:0;transform:rotate(-15deg) scale(.75)}28%{opacity:1}38%{top:49%;transform:rotate(12deg) scale(1.08)}43%,100%{top:49%;opacity:0;transform:rotate(0) scale(.9)}}
+@keyframes button-takeaway{0%,7%{opacity:0;transform:translate(-50%,18px) scale(.85)}13%,43%{opacity:1;transform:translate(-50%,0) scale(1)}48%{opacity:1;filter:grayscale(0)}53%{opacity:1;filter:grayscale(1)}62%{opacity:1;transform:translate(35px,0) scale(.96)}78%,100%{opacity:0;transform:translate(560px,0) scale(.85)}}
+@keyframes gioren-christmas-pull{0%,52%{transform:translateX(0)}62%{transform:translateX(12px)}78%,100%{transform:translateX(125%)}}
+@keyframes caption-fade{0%,10%,75%,100%{opacity:0}18%,58%{opacity:1}}
+@media(max-width:680px){.holiday-stage{min-height:330px}.holiday-stage .holiday-gioren{max-height:330px}.holiday-subscribe{bottom:13%}.holiday-button{padding:12px 16px;font-size:10px}.holiday-prompt{font-size:8px}.holiday-caption{font-size:7px}}
+@media(prefers-reduced-motion:reduce){.holiday-stage .holiday-gioren,.holiday-santa,.holiday-gift,.holiday-subscribe,.holiday-caption{animation:none!important}.holiday-santa,.holiday-gift,.holiday-caption{display:none}}
