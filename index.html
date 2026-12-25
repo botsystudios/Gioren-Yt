@@ -11,7 +11,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css?v=13">
 </head>
-<body>
+<body class="intro-playing">
+<div class="launch-cutscene" id="launchCutscene" role="dialog" aria-label="Gioren website launch animation">
+<div class="cutscene-topline">A GIOREN COMMUNITY ORIGINAL <span>✦</span> CHRISTMAS PREMIERE</div>
+<div class="cutscene-title">THE SHOW IS ABOUT TO BEGIN</div>
+<div class="cutscene-character"><img src="assets/welcome_admin.gif" alt="Gioren waving"></div>
+<div class="cutscene-santa" aria-hidden="true"><span>🎅</span><span>🛷</span></div>
+<div class="cutscene-gift" aria-hidden="true">🎁</div>
+<div class="cutscene-subscribe"><span class="cutscene-prompt">SANTA LEFT YOU A LITTLE SOMETHING</span><a class="cutscene-button" href="https://www.youtube.com/@gioren-v1g" target="_blank" rel="noreferrer"><b>▶</b> SUBSCRIBE <span>↗</span></a></div>
+<div class="cutscene-caption">EVEN SANTA SUBSCRIBED.<strong>NOW IT’S YOUR TURN!</strong></div>
+<button class="cutscene-skip" id="skipCutscene" type="button">SKIP INTRO ↗</button>
+<div class="cutscene-progress"><i></i></div>
+</div>
 <div class="sky" aria-hidden="true"><div class="moon"></div><div class="stars"></div><div class="snow snow-a"></div><div class="snow snow-b"></div><div class="light-string"></div></div>
 <header class="site-header">
   <a class="brand" href="#home" aria-label="Gioren home"><span class="brand-mark">G</span><span>GIOREN</span></a>
@@ -23,17 +34,8 @@
 <section class="hero">
   <div class="hero-kicker"><span class="live-dot"></span> THE OFFICIAL GIOREN EXPERIENCE <span class="kicker-line"></span><span class="kicker-side">VIDEOS · PEOPLE · GOOD TIMES</span></div>
   <div class="hero-layout">
-    <div class="hero-character holiday-stage" aria-label="Gioren's Christmas subscribe animation">
-      <div class="holiday-santa" aria-hidden="true"><span class="santa-rider">🎅</span><span class="santa-sleigh">🛷</span></div>
-      <div class="holiday-gift" aria-hidden="true">🎁</div>
-      <div class="holiday-subscribe">
-        <span class="holiday-prompt">GI OREN HAS A LITTLE SURPRISE</span>
-        <a class="holiday-button" href="https://www.youtube.com/@gioren-v1g" target="_blank" rel="noreferrer">
-          <span class="holiday-play">▶</span><span>SUBSCRIBE</span><b>↗</b>
-        </a>
-      </div>
+    <div class="hero-character" aria-label="Gioren character artwork">
       <img class="hero-gif holiday-gioren" src="assets/welcome_admin.gif" alt="Gioren waving">
-      <span class="holiday-caption">EVEN SANTA SUBSCRIBED. NOW IT’S YOUR TURN! ✦</span>
     </div>
     <div class="hero-content">
       <p class="overline">WELCOME TO THE CHANNEL</p>
