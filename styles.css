@@ -36,3 +36,13 @@
 @keyframes orb-breathe{0%,100%{filter:brightness(1);transform:translateY(0)}50%{filter:brightness(1.12);transform:translateY(-7px)}}
 @media(max-width:680px){.hero-gif{animation:hero-wave 3.2s ease-in-out infinite}.sky{height:900px}}
 @media(prefers-reduced-motion:reduce){.sky,.stars,.snow,.light-string:after,.hero-gif,.hero-content,.hero h1,.video-panel:before,.video-panel:after,.play-button,.about-orb{animation:none!important}}
+
+
+/* Restored CSS character with a clearly visible waving hand */
+.hero-gif{display:none!important;animation:none!important}
+.hero-character{height:485px;min-height:485px;max-height:none;overflow:visible;position:relative}
+.character-arm{z-index:6;top:205px;right:13%;width:42px;height:145px;border-radius:22px;background:linear-gradient(90deg,#ffc77f,#d98955);border:3px solid #a94f44;transform:rotate(-38deg);transform-origin:50% 92%;animation:gioren-wave 1.15s ease-in-out infinite}
+.character-hand{position:absolute;top:-37px;left:-5px;width:50px;height:48px;border-radius:48% 48% 42% 42%;background:linear-gradient(145deg,#ffd69c,#d98955);border:3px solid #a94f44;box-shadow:12px -20px 0 -7px #f3b879,0 -28px 0 -7px #f3b879,-12px -22px 0 -7px #f3b879,-22px -10px 0 -7px #f3b879}
+@keyframes gioren-wave{0%,100%{transform:rotate(-38deg)}25%{transform:rotate(-58deg)}50%{transform:rotate(-30deg)}75%{transform:rotate(-55deg)}}
+@media(max-width:680px){.hero-character{height:420px;min-height:420px;margin:8px auto 0}.character-arm{top:190px;right:9%}}
+@media(prefers-reduced-motion:reduce){.character-arm{animation:none!important}}
