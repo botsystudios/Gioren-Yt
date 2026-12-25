@@ -155,3 +155,13 @@
 @keyframes caption-fade{0%,10%,75%,100%{opacity:0}18%,58%{opacity:1}}
 @media(max-width:680px){.holiday-stage{min-height:330px}.holiday-stage .holiday-gioren{max-height:330px}.holiday-subscribe{bottom:13%}.holiday-button{padding:12px 16px;font-size:10px}.holiday-prompt{font-size:8px}.holiday-caption{font-size:7px}}
 @media(prefers-reduced-motion:reduce){.holiday-stage .holiday-gioren,.holiday-santa,.holiday-gift,.holiday-subscribe,.holiday-caption{animation:none!important}.holiday-santa,.holiday-gift,.holiday-caption{display:none}}
+
+/* Loading-screen inspired Christmas scene with Santa riding his sleigh. */
+.holiday-stage{background:radial-gradient(ellipse at 50% 48%,#123d72a8 0,transparent 67%);border:1px solid #8bdcff20;border-radius:18px;box-shadow:inset 0 0 55px #087dff16}
+.holiday-stage:before{content:"";position:absolute;inset:12px;border:1px solid #a8e8ff20;border-radius:12px;pointer-events:none;z-index:0}
+.holiday-santa{display:flex;align-items:center;gap:0;width:max-content;font-size:clamp(40px,5vw,58px);white-space:nowrap;filter:drop-shadow(0 8px 10px #0009)}
+.santa-rider{position:relative;z-index:2;margin-right:-8px;transform:translateY(-12px) rotate(-8deg)}
+.santa-sleigh{position:relative;z-index:1;font-size:1.35em;transform:scaleX(-1)}
+.holiday-caption{bottom:3%;font-size:clamp(8px,1vw,10px);letter-spacing:1.5px;text-align:center;color:#e6faff;text-shadow:0 0 12px #20bfff,0 2px 8px #00152e;animation:caption-fade 14s ease-in-out infinite}
+@keyframes santa-delivery{0%,8%{transform:translate(-35px,-15px) rotate(-8deg);left:-40%;opacity:0}17%{opacity:1}28%{left:24%;transform:translate(0,0) rotate(3deg)}39%,100%{left:24%;opacity:0;transform:translate(20px,-12px) rotate(9deg)}}
+@media(max-width:680px){.holiday-stage{border-radius:12px}.holiday-stage:before{inset:7px}.holiday-santa{font-size:42px}.holiday-caption{max-width:90%;line-height:1.5}}
