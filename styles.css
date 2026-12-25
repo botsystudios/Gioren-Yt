@@ -16,8 +16,8 @@
 @keyframes snow-glow{0%{opacity:.08}100%{opacity:.27}}
 .light-string:after{animation:bulb-twinkle 3.8s ease-in-out infinite alternate}
 @keyframes bulb-twinkle{0%{opacity:.72;filter:drop-shadow(0 0 4px #ffc65c)}50%{opacity:1;filter:drop-shadow(0 0 11px #fff0a0)}100%{opacity:.82;filter:drop-shadow(0 0 6px #ffc65c)}}
-.hero-gif{animation:hero-float 6s ease-in-out infinite;transform-origin:50% 55%}
-@keyframes hero-float{0%,100%{transform:translateY(0) rotate(-.35deg)}50%{transform:translateY(-11px) rotate(.35deg)}}
+.hero-gif{animation:hero-wave 3.2s ease-in-out infinite;transform-origin:50% 88%;will-change:transform}
+@keyframes hero-wave{0%,100%{transform:translateY(0) rotate(-2deg)}25%{transform:translateY(-5px) rotate(1.5deg)}50%{transform:translateY(0) rotate(3deg)}75%{transform:translateY(-5px) rotate(-1.5deg)}}
 .hero-content{animation:hero-enter 1s cubic-bezier(.2,.75,.2,1) both}
 @keyframes hero-enter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
 .hero h1{background:linear-gradient(110deg,#fff 0%,#fff 38%,#bcefff 48%,#fff 58%,#fff 100%);background-size:220% 100%;background-clip:text;-webkit-background-clip:text;animation:title-sheen 9s ease-in-out infinite;color:transparent}
@@ -34,5 +34,5 @@
 .community-card:hover:after{left:125%}
 .about-orb{animation:orb-breathe 7s ease-in-out infinite}
 @keyframes orb-breathe{0%,100%{filter:brightness(1);transform:translateY(0)}50%{filter:brightness(1.12);transform:translateY(-7px)}}
-@media(max-width:680px){.hero-gif{animation:hero-float 6s ease-in-out infinite}.sky{height:900px}}
+@media(max-width:680px){.hero-gif{animation:hero-wave 3.2s ease-in-out infinite}.sky{height:900px}}
 @media(prefers-reduced-motion:reduce){.sky,.stars,.snow,.light-string:after,.hero-gif,.hero-content,.hero h1,.video-panel:before,.video-panel:after,.play-button,.about-orb{animation:none!important}}
