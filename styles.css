@@ -278,3 +278,52 @@ body.intro-playing>.site-header,body.intro-playing>main,body.intro-playing>.tick
 .santa-boots{position:absolute;z-index:3;left:20px;bottom:0;width:75px;height:18px;border-left:19px solid #292b39;border-right:19px solid #292b39;border-radius:0 0 12px 12px}
 .santa-sleigh{font-size:1.18em;filter:drop-shadow(0 8px 8px #0008);margin-left:-8px}
 @media(max-width:680px){.santa-figure{transform:scale(.72) rotate(-5deg);transform-origin:center right;margin-right:-24px}.santa-sleigh{font-size:1em}}
+
+
+/* Final cinematic timing: message appears only after the subscribe button exits. */
+@keyframes cutscene-button-in{
+  0%,12%{opacity:0;transform:translateY(25px) scale(.85)}
+  20%,64%{opacity:1;transform:none}
+  72%,100%{opacity:0;transform:translate(180%,-8px) scale(.9)}
+}
+@keyframes cutscene-caption-in{
+  0%,77%{opacity:0;transform:translate(-50%,22px);filter:blur(5px)}
+  84%,94%{opacity:1;transform:translate(-50%,0);filter:blur(0)}
+  100%{opacity:0;transform:translate(-50%,-8px)}
+}
+/* More dimensional, lifelike Santa illustration. */
+.santa-figure{width:132px;height:178px;flex-basis:132px;transform:rotate(-5deg);filter:drop-shadow(0 13px 12px #0009)}
+.santa-face{
+  left:41px;top:29px;width:51px;height:50px;
+  background:radial-gradient(ellipse at 34% 28%,#ffe9d5 0 18%,#f2bd98 48%,#bd7657 100%);
+  border:2px solid #f7e4d5;box-shadow:inset -5px -4px 7px #9b574755;
+}
+.santa-face:before,.santa-face:after{top:20px;width:6px;height:8px;background:#29202a;box-shadow:0 1px 0 #fff8}
+.santa-face:before{left:11px}.santa-face:after{right:11px}
+.santa-face b{top:31px;left:20px;width:10px;height:5px;border-bottom:2px solid #873b35}
+.santa-hat{
+  left:31px;top:4px;width:69px;height:43px;
+  background:linear-gradient(135deg,#ff5260 0%,#d41432 48%,#8e0924 100%);
+  border-bottom:10px solid #fff8ef;box-shadow:inset 7px 4px 8px #fff3;
+}
+.santa-hat:after{right:-9px;top:-9px;width:19px;height:19px;background:radial-gradient(circle at 35% 30%,#fff,#d9d5d0)}
+.santa-beard{
+  left:37px;top:62px;width:61px;height:51px;
+  background:linear-gradient(135deg,#fff 0%,#f7f0e5 54%,#c9c2b8 100%);
+  clip-path:polygon(0 0,100% 0,95% 43%,78% 70%,51% 100%,24% 75%,5% 43%);
+  filter:drop-shadow(0 4px 2px #0004);
+}
+.santa-body{
+  left:19px;top:88px;width:91px;height:80px;
+  background:linear-gradient(115deg,#ff4a59 0%,#c91532 52%,#790d26 100%);
+  border:5px solid #f6eee6;box-shadow:inset 9px 0 10px #fff2,inset -9px -4px 12px #42071977;
+}
+.santa-body:after{top:46px;height:10px;background:linear-gradient(90deg,#1d2639,#414b60,#151c2b);border-top:2px solid #e8c66e;border-bottom:2px solid #e8c66e}
+.santa-body b{top:46px;left:37px;width:14px;height:10px;background:linear-gradient(135deg,#fff0a5,#b98227);border:2px solid #f6d77d}
+.santa-arm{
+  right:-2px;top:96px;width:34px;height:67px;
+  background:linear-gradient(90deg,#8f0c26,#e52a43 48%,#ff5a61);
+  border:5px solid #f7eee6;box-shadow:inset 5px 0 7px #fff3;
+}
+.santa-boots{left:23px;width:83px;height:19px;border-left:22px solid #171d2c;border-right:22px solid #171d2c;filter:drop-shadow(0 3px 2px #0006)}
+@media(max-width:680px){.santa-figure{transform:scale(.72) rotate(-5deg);transform-origin:center right}}
