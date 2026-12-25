@@ -165,3 +165,59 @@
 .holiday-caption{bottom:3%;font-size:clamp(8px,1vw,10px);letter-spacing:1.5px;text-align:center;color:#e6faff;text-shadow:0 0 12px #20bfff,0 2px 8px #00152e;animation:caption-fade 14s ease-in-out infinite}
 @keyframes santa-delivery{0%,8%{transform:translate(-35px,-15px) rotate(-8deg);left:-40%;opacity:0}17%{opacity:1}28%{left:24%;transform:translate(0,0) rotate(3deg)}39%,100%{left:24%;opacity:0;transform:translate(20px,-12px) rotate(9deg)}}
 @media(max-width:680px){.holiday-stage{border-radius:12px}.holiday-stage:before{inset:7px}.holiday-santa{font-size:42px}.holiday-caption{max-width:90%;line-height:1.5}}
+
+
+/* Final pass: keep the supplied GIF untouched while the Christmas elements animate. */
+.holiday-stage .holiday-gioren{
+  position:relative;
+  z-index:1;
+  animation:none!important;
+  transform:none!important;
+}
+.holiday-subscribe{
+  z-index:9;
+  animation:holiday-button-sequence 14s ease-in-out infinite;
+}
+.holiday-button{
+  animation:holiday-button-grey 14s ease-in-out infinite;
+}
+.holiday-santa{
+  animation:holiday-santa-pass 14s ease-in-out infinite;
+}
+.holiday-gift{
+  animation:holiday-gift-land 14s cubic-bezier(.2,.75,.25,1) infinite;
+}
+.holiday-caption{
+  animation:holiday-caption-show 14s ease-in-out infinite;
+}
+@keyframes holiday-santa-pass{
+  0%,8%{left:-42%;opacity:0;transform:translateY(-12px) rotate(-8deg)}
+  16%{opacity:1}
+  28%{left:24%;opacity:1;transform:translateY(0) rotate(3deg)}
+  39%,100%{left:110%;opacity:0;transform:translateY(-10px) rotate(8deg)}
+}
+@keyframes holiday-gift-land{
+  0%,23%{top:-18%;opacity:0;transform:rotate(-15deg) scale(.75)}
+  28%{opacity:1}
+  39%{top:48%;opacity:1;transform:rotate(10deg) scale(1)}
+  46%,100%{top:48%;opacity:0;transform:rotate(0) scale(.92)}
+}
+@keyframes holiday-button-grey{
+  0%,46%{filter:grayscale(0);background:#ff163d}
+  52%,100%{filter:grayscale(1);background:#858b96}
+}
+@keyframes holiday-button-sequence{
+  0%,7%{opacity:0;transform:translate(-50%,18px) scale(.88)}
+  13%,48%{opacity:1;transform:translate(-50%,0) scale(1)}
+  54%{opacity:1;transform:translate(-50%,0) scale(1)}
+  61%{opacity:1;transform:translate(-5%,0) scale(.98)}
+  73%,100%{opacity:0;transform:translate(180%,-8px) scale(.86)}
+}
+@keyframes holiday-caption-show{
+  0%,57%,100%{opacity:0}
+  66%,91%{opacity:1}
+}
+@media(max-width:680px){
+  .holiday-stage .holiday-gioren{max-height:330px}
+  .holiday-santa{font-size:42px}
+}
