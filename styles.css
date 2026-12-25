@@ -100,3 +100,37 @@
   }
   .hero-character .character-hand{width:37px;height:37px;top:-24px}
 }
+
+
+/* Restore the original animated character artwork; remove the misplaced CSS-drawn arm. */
+.hero-character{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:visible;
+}
+.hero-character .hero-gif{
+  display:block!important;
+  width:min(100%,560px);
+  height:auto;
+  max-height:485px;
+  object-fit:contain;
+  margin:auto;
+  transform:none!important;
+  transform-origin:center;
+  animation:none!important;
+  filter:drop-shadow(0 0 28px #087dff55) drop-shadow(0 18px 30px #0006);
+}
+@media(max-width:680px){
+  .hero-character{
+    width:100%;
+    height:auto;
+    min-height:0;
+    max-height:none;
+    margin:10px auto 0;
+  }
+  .hero-character .hero-gif{
+    width:min(100%,430px);
+    max-height:360px;
+  }
+}
