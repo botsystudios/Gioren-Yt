@@ -38,46 +38,5 @@
 @media(prefers-reduced-motion:reduce){.sky,.stars,.snow,.light-string:after,.hero-gif,.hero-content,.hero h1,.video-panel:before,.video-panel:after,.play-button,.about-orb{animation:none!important}}
 
 
-/* Character arm: anchored to the right shoulder so it stays in place */
+/* Keep the original character artwork; disable the misplaced replacement arm. */
 .hero-gif{display:none!important;animation:none!important}
-.hero-character{height:485px;min-height:485px;max-height:none;overflow:visible;position:relative}
-.character-arm{
-  position:absolute;z-index:6;
-  top:190px;left:calc(50% + 78px);
-  width:36px;height:145px;
-  border:3px solid #a94f44;border-radius:22px;
-  background:linear-gradient(90deg,#ffc77f,#d98955);
-  transform:rotate(-38deg);transform-origin:50% 96%;
-  animation:gioren-wave 1.15s ease-in-out infinite;
-}
-.character-hand{
-  position:absolute;top:-39px;left:-10px;
-  width:54px;height:48px;
-  border:3px solid #a94f44;border-radius:48% 48% 44% 44%;
-  background:linear-gradient(145deg,#ffdca9,#e6a06a);
-}
-.character-hand:before{
-  content:"";position:absolute;left:5px;top:-18px;
-  width:39px;height:27px;border-radius:18px 18px 9px 9px;
-  background:repeating-linear-gradient(90deg,#ffd49b 0 8px,#a94f44 8px 10px);
-  border:2px solid #a94f44;border-bottom:0;
-}
-.character-hand:after{
-  content:"";position:absolute;left:-12px;top:9px;
-  width:18px;height:25px;border-radius:12px;
-  background:#f3b879;border:2px solid #a94f44;
-  transform:rotate(-35deg);
-}
-@keyframes gioren-wave{
-  0%,100%{transform:rotate(-38deg)}
-  25%{transform:rotate(-55deg)}
-  50%{transform:rotate(-29deg)}
-  75%{transform:rotate(-52deg)}
-}
-@media(max-width:850px){.character-arm{left:calc(50% + 70px)}}
-@media(max-width:680px){
-  .hero-character{height:320px;min-height:320px;margin:auto}
-  .character-arm{top:142px;left:calc(50% + 58px);width:30px;height:112px}
-  .character-hand{transform:scale(.82);transform-origin:bottom left}
-}
-@media(prefers-reduced-motion:reduce){.character-arm{animation:none!important}}
