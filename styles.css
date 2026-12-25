@@ -327,3 +327,39 @@ body.intro-playing>.site-header,body.intro-playing>main,body.intro-playing>.tick
 }
 .santa-boots{left:23px;width:83px;height:19px;border-left:22px solid #171d2c;border-right:22px solid #171d2c;filter:drop-shadow(0 3px 2px #0006)}
 @media(max-width:680px){.santa-figure{transform:scale(.72) rotate(-5deg);transform-origin:center right}}
+
+
+/* Center the subscribe moment and align the gift drop with it. */
+.cutscene-subscribe{
+  left:50%;
+  top:70%;
+  transform:translateX(-50%);
+  animation:cutscene-button-in 12s ease-in-out infinite;
+}
+.cutscene-gift{
+  left:50%;
+  transform:translateX(-50%);
+  top:-15%;
+  animation:cutscene-gift-drop 12s cubic-bezier(.2,.75,.25,1) infinite;
+}
+.cutscene-santa{
+  top:34%;
+  animation:cutscene-santa-flight 12s ease-in-out infinite;
+}
+@keyframes cutscene-santa-flight{
+  0%,8%{left:-35%;opacity:0;transform:translateY(-18px) rotate(-8deg)}
+  15%{opacity:1}
+  30%{left:calc(50% - 85px);opacity:1;transform:translateY(-18px) rotate(2deg)}
+  39%{left:calc(50% - 85px);opacity:1;transform:translateY(-18px) rotate(2deg)}
+  48%,100%{left:115%;opacity:0;transform:translateY(-12px) rotate(8deg)}
+}
+@keyframes cutscene-gift-drop{
+  0%,37%{top:-15%;opacity:0;transform:translateX(-50%) rotate(-20deg) scale(.7)}
+  42%{opacity:1}
+  55%{top:62%;opacity:1;transform:translateX(-50%) rotate(10deg) scale(1.05)}
+  61%,100%{top:62%;opacity:0;transform:translateX(-50%) rotate(0) scale(.9)}
+}
+@media(max-width:680px){
+  .cutscene-subscribe{left:50%;top:68%;transform:translateX(-50%)}
+  .cutscene-gift{left:50%}
+}
